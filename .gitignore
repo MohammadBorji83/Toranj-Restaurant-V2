@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.log
+.env*
+
+# Local design and workspace files
+*.fig
+!Toranj-RTL.fig
+.openai/
+.vercel/
+.DS_Store
+Thumbs.db
